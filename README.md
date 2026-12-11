@@ -1,91 +1,290 @@
-# Hi, I'm Alexander Mejia 👨‍💻
 
-### Software Engineering Student | Web Developer | Cloud & Automation Enthusiast
+<h1 align="center">Hi, I'm Alexander Mejia 👨‍💻</h1>
 
-I am a **Software Engineering student** with completed coursework in **Computer Science and Systems Engineering**, currently in the final stage of my undergraduate degree. I am expected to graduate in **October 2026** as a **Software Engineer**.
+<h3 align="center">
+  Full Stack Developer | Systems Engineer | AWS Cloud & DevOps
+</h3>
 
-I am also currently in the **5th trimester of a Master's Degree in Industrial Management**, where I continue strengthening my knowledge in process improvement, project management, productivity, operations, and technology-driven solutions.
+<p align="center">
+  Building software solutions that connect technology, business, and process improvement.
+</p>
 
-My main focus is on **web development, cloud computing, automation, databases, and software architecture**. I enjoy building practical solutions that solve real problems, improve workflows, and create value through technology.
+<p align="center">
+  <a href="https://www.linkedin.com/in/alexander-mejia-05961a217/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:b.alex.mejia@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/Alex-M21">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 Software Engineering student, expected graduation: **October 2026**
-- 📚 Currently in the **5th trimester of a Master's Degree in Industrial Management**
-- 💻 Passionate about **web development, automation, and cloud-based solutions**
-- 🧠 Interested in **software architecture, data analysis, DevOps, and process optimization**
-- 🌱 Continuously learning and improving through academic, personal, and professional projects
-- 🤝 Open to collaboration, learning opportunities, and software development projects
+I am a **Computer Science and Systems Engineer** and **Full Stack Developer** from Guatemala, with over one year of freelance experience in web development and cloud deployment.
+
+My experience includes frontend and backend development, REST API development, database design, software testing, cloud infrastructure, and CI/CD automation.
+
+I am currently completing a **Master's Degree in Industrial Management** at the University of San Carlos of Guatemala (USAC), strengthening my knowledge of project management, process improvement, productivity, and business operations.
+
+I also work as a **Teaching Assistant at the Faculty of Engineering of USAC**, where I teach mathematics, solve computational problems, and coordinate academic assessments.
+
+My professional goal is to grow as a software engineer, develop strong technical expertise, and progressively take on technology leadership and project management responsibilities.
+
+- 🎓 Computer Science and Systems Engineer.
+- 📚 Master's Degree in Industrial Management — final stage.
+- 💼 Freelance Full Stack Developer.
+- ☁️ Experience deploying applications on AWS.
+- 👨‍🏫 Teaching Assistant at USAC.
+- 📊 Interested in software architecture, business intelligence, and process optimization.
+- 🌎 Based in Guatemala.
+- 🤝 Open to software engineering opportunities and collaboration.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
 ### Programming Languages
 
-![Java](https://img.shields.io/badge/Java-E34A86?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
 ### Frontend Development
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-### Backend & Databases
+### Backend Development
 
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square)
+![OOP](https://img.shields.io/badge/Object_Oriented_Programming-5C2D91?style=flat-square)
 
-### Cloud, DevOps & Tools
+### Databases
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+
+### Cloud Computing
+
+![AWS](https://img.shields.io/badge/Amazon_Web_Services-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+**AWS Services**
+
+![EC2](https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white)
+![S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
+![RDS](https://img.shields.io/badge/RDS-527FFF?style=flat-square&logo=amazonrds&logoColor=white)
+![Route 53](https://img.shields.io/badge/Route_53-8C4FFF?style=flat-square)
+![CloudFront](https://img.shields.io/badge/CloudFront-8C4FFF?style=flat-square)
+![IAM](https://img.shields.io/badge/IAM-DD344C?style=flat-square)
+![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square)
+
+### DevOps & Infrastructure
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square)
+![HTTPS](https://img.shields.io/badge/SSL%2FHTTPS-009639?style=flat-square)
+![DNS](https://img.shields.io/badge/DNS-0052CC?style=flat-square)
+
+### Testing, Analytics & Project Management
+
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=flat-square)
 
 ---
 
-## 💡 Areas of Interest
+## 💼 Professional Experience
 
-- **Frontend Development:** building interactive, responsive, and user-friendly interfaces.
-- **Backend Development:** creating APIs, managing databases, and designing scalable systems.
-- **Cloud Computing:** deploying and managing applications using cloud platforms such as AWS and Google Cloud.
-- **Automation:** improving workflows through scripts, tools, and digital solutions.
-- **Industrial Management:** combining software engineering with process improvement, productivity, and operational efficiency.
-- **Data Analysis:** working with information to support better technical and business decisions.
+### Freelance Full Stack Developer
+
+**Independent Professional | Guatemala**
+
+- Develop responsive websites and full stack web applications.
+- Design and implement frontend and backend solutions.
+- Develop REST APIs and relational and non-relational databases.
+- Gather requirements and perform software testing.
+- Deploy and maintain applications using AWS cloud services.
+- Configure web servers, domains, DNS, and SSL certificates.
+- Implement CI/CD workflows and deployment automation.
+- Integrate web analytics to support data-driven decisions.
+
+### Teaching Assistant II — Mathematics Department
+
+**University of San Carlos of Guatemala (USAC)**
+
+*January 2024 – Present*
+
+- Teach university-level mathematics courses.
+- Guide students in analytical and computational problem-solving.
+- Coordinate academic assessments and learning activities.
+- Apply technology to support teaching and academic productivity.
+- Develop communication, leadership, and team coordination skills.
 
 ---
 
-## 📌 Featured Projects
+## 🚀 Featured Projects
 
-### 🚚 Transport Company Website  
-A web project focused on presenting transportation services through a clean, professional, and responsive interface.
+### 🔧 Business Management Platform
 
-### 🌿 Cardamom Business Website  
+**Postgraduate Thesis Project | In Development**
+
+A full stack web platform designed to support business digital transformation, operational management, and data-driven decision-making.
+
+**Main features:**
+
+- Public-facing website for business services.
+- Administrative dashboard.
+- Digital management of business records.
+- Service order management.
+- Productivity indicators and KPIs.
+- Statistical dashboards.
+- AWS cloud deployment.
+
+**Focus:** Full Stack Development, Business Process Improvement, Cloud Computing, and Data Analytics.
+
+---
+
+### 🚚 Transport Company Website
+
+A responsive corporate website developed to establish the company's digital presence and promote its transportation services.
+
+**Main features:**
+
+- Responsive web design.
+- Business and transportation services presentation.
+- AWS cloud deployment.
+- Domain and DNS configuration.
+- SSL/HTTPS configuration.
+- Google Analytics integration.
+
+**Focus:** Web Development, Cloud Infrastructure, and Digital Presence.
+
+---
+
+### 🧮 Numerical Methods Calculator
+
+A collaborative React application developed to help university students solve numerical methods problems.
+
+**Main features:**
+
+- Interactive mathematical calculations.
+- Numerical problem-solving tools.
+- User-friendly interface.
+- Educational and academic support.
+
+**Technologies:** React, JavaScript, HTML, CSS.
+
+---
+
+### 🗄️ Full Stack CRUD Applications
+
+Academic software projects developed collaboratively, integrating frontend applications, backend services, and databases.
+
+**Main features:**
+
+- CRUD operations.
+- REST API development.
+- Database integration.
+- API testing with Postman.
+- Version control with Git.
+
+**Focus:** Full Stack Development, Software Engineering, and Team Collaboration.
+
+---
+
+### 🧩 Loyalty and Rewards System
+
+A React-based application designed to manage customer rewards, points, packages, and administrative operations.
+
+**Focus:** Frontend Development and Business Management.
+
+---
+
+### 🌿 Cardamom Business Website
+
 An academic and business-oriented web project designed to showcase products, services, and company information.
 
-### 🎓 University Calculator  
-A practical tool created to support students with academic calculations and improve productivity.
+**Focus:** Web Development and Digital Business Solutions.
 
-### 🧩 Loyalty and Rewards System  
-A React-based application designed to manage clients, rewards, points, packages, and administrative features.
+---
 
-> I am continuously improving my portfolio and adding new projects related to web development, cloud deployment, automation, and software engineering.
+## 🎓 Education
+
+| Degree / Program | Institution | Period |
+|---|---|---|
+| Master's Degree in Industrial Management | USAC | 2025 – Present |
+| Specialization in Industrial Management | USAC | 2025 – Present |
+| Computer Science and Systems Engineering | USAC | 2019 – 2026 |
+
+**Master's Degree Status:** Final stage.
+
+---
+
+## 📋 Software Engineering & Management
+
+My academic and professional background allows me to combine software development with business and industrial management principles.
+
+### Software Engineering
+
+- Full Stack Development.
+- REST API Design.
+- Database Design.
+- Object-Oriented Programming.
+- Software Testing.
+- Requirements Analysis.
+- Software Architecture.
+- Microservices Fundamentals.
+- Cloud Deployment.
+- CI/CD Automation.
+
+### Industrial & Project Management
+
+- Project Management.
+- Business Process Improvement.
+- Productivity Management.
+- Operational Efficiency.
+- Performance Indicators (KPIs).
+- Data-Driven Decision-Making.
+- Agile Methodologies.
+- Scrum Fundamentals.
+- Digital Transformation.
+
+---
+
+## 🏆 Leadership & Academic Activities
+
+- **Specific Admission Tests Supervisor — FIUSAC**  
+  August 2026 – October 2026.
+
+- **COECYS Congress Organizer**  
+  January 2024 – October 2024.
+
+- **Teaching Assistant II — Mathematics Department**  
+  January 2024 – Present.
+
+These experiences have strengthened my communication, organization, leadership, and team coordination skills.
 
 ---
 
@@ -106,9 +305,7 @@ A React-based application designed to manage clients, rewards, points, packages,
 </p>
 
 <p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=Alex-M21&theme=radical&hide_border=true" alt="GitHub Streak" />
-  </a>
+  <img src="https://streak-stats.demolab.com?user=Alex-M21&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
@@ -119,15 +316,37 @@ A React-based application designed to manage clients, rewards, points, packages,
   <img src="https://img.shields.io/github/followers/Alex-M21?style=social" alt="GitHub Followers" />
   <img src="https://img.shields.io/github/stars/Alex-M21?style=social" alt="GitHub Stars" />
 </p>
+
+---
+
+## 📈 Currently Learning
+
+- Advanced Software Architecture.
+- Cloud Architecture and AWS Best Practices.
+- DevOps and Infrastructure Automation.
+- Software Quality and Automated Testing.
+- Agile Project Management.
+- Business Intelligence and Data Analytics.
+- Professional English.
+
 ---
 
 ## 🎯 Professional Goals
 
-- Continue growing as a **Software Engineer** with strong technical and analytical skills.
-- Build scalable, useful, and sustainable software solutions.
-- Apply technology to improve business processes, productivity, and decision-making.
-- Collaborate on meaningful projects that challenge me and help me grow professionally.
-- Contribute to the technological development of my country through practical and innovative solutions.
+- Grow as a Full Stack Developer and Software Engineer.
+- Strengthen my expertise in software architecture and cloud computing.
+- Build secure, maintainable, and scalable software solutions.
+- Gain experience working with professional engineering teams.
+- Apply technology to improve business processes and productivity.
+- Progress toward technical leadership and technology project management roles.
+- Contribute to technological development in Guatemala.
+
+---
+
+## 🌎 Languages
+
+- Spanish — Native.
+- English — Intermediate.
 
 ---
 
@@ -136,17 +355,14 @@ A React-based application designed to manage clients, rewards, points, packages,
 - **LinkedIn:** [Alexander Mejia](https://www.linkedin.com/in/alexander-mejia-05961a217/)
 - **Email:** [b.alex.mejia@gmail.com](mailto:b.alex.mejia@gmail.com)
 - **GitHub:** [Alex-M21](https://github.com/Alex-M21)
+- **Location:** Guatemala.
 
 ---
 
-## ☕ Fun Facts
+<p align="center">
+  <i>Combining software engineering, cloud technology, and industrial management to build solutions that create real business value.</i>
+</p>
 
-- I enjoy learning new technologies and applying them in real projects.
-- I believe that teaching is one of the best ways to keep learning.
-- Exercise is part of my daily routine and helps me stay focused and balanced.
-- I enjoy building solutions that make people's work easier through automation and software.
-
----
-
-Thanks for visiting my profile!  
-Feel free to connect with me, explore my repositories, or collaborate on interesting projects. 🚀
+<p align="center">
+  Thanks for visiting my profile! 🚀
+</p>
